@@ -4,8 +4,8 @@
 
 ## CDN 基础链接
 
-- 国内镜像固定版本标签（推荐，永久稳定缓存）：`https://cdn.jsdmirror.com/gh/dawig21/CM-Yaoyao@v1.0.1/assets`
-- jsDelivr 官方固定版本标签：`https://cdn.jsdelivr.net/gh/dawig21/CM-Yaoyao@v1.0.1/assets`
+- 国内镜像固定版本标签（推荐，永久稳定缓存）：`https://cdn.jsdmirror.com/gh/dawig21/CM-Yaoyao@v1.0.2/assets`
+- jsDelivr 官方固定版本标签：`https://cdn.jsdelivr.net/gh/dawig21/CM-Yaoyao@v1.0.2/assets`
 - 主分支最新：`https://cdn.jsdmirror.com/gh/dawig21/CM-Yaoyao@main/assets`
 
 ## 目录结构
